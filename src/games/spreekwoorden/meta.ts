@@ -9,7 +9,7 @@ export const spreekwoordenGame: Game = {
   tagline: 'Raad de betekenis van Nederlandse spreekwoorden en uitdrukkingen.',
   tag: 'Spreken',
   description:
-    'Een Nederlands spreekwoord of uitdrukking verschijnt op het scherm. Bespreek wat je denkt dat het betekent — en onthul daarna de uitleg.',
+    'Lees samen een Nederlands spreekwoord of een uitdrukking. Wat denken jullie dat het betekent? Bekijk daarna de uitleg.',
   howToPlay: [
     'Lees het spreekwoord hardop voor.',
     'Bespreek samen wat jullie denken dat het betekent.',

@@ -9,7 +9,7 @@ export const stellingenGame: Game = {
   tagline: 'Wat vind jij? Geef je mening over een stelling.',
   tag: 'Mening geven',
   description:
-    'Een stelling verschijnt op het scherm. Elk van jullie geeft zijn of haar mening — er is geen goed of fout antwoord. Juist het gesprek erover telt.',
+    'Lees de stelling en vertel om de beurt wat je ervan vindt. Denken jullie er anders over? Vraag elkaar waarom.',
   howToPlay: [
     'Kies een taalniveau (A1 t/m B2).',
     'Lees de stelling hardop voor.',

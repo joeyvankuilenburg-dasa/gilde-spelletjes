@@ -12,7 +12,7 @@ export const wieWatBenIkGame: Game = {
     'Één speler ziet de kaart, de ander stelt ja/nee-vragen om te raden wat erop staat. Kies een categorie of mix alles door elkaar.',
   howToPlay: [
     'Kies een categorie of laat alles door elkaar komen.',
-    'Speler A kijkt weg — speler B tikt op de kaart om die te onthullen.',
+    'Speler A kijkt weg. Speler B tikt op de kaart om te zien wat erop staat.',
     'Speler A stelt ja/nee-vragen: "Ben ik een dier?", "Leef ik nog?"',
     'Na het raden: tik op "Geraden!" of "Overgeslagen" voor de volgende kaart.',
   ],

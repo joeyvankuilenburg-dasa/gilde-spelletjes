@@ -9,7 +9,7 @@ export const beeldradenGame: Game = {
   tagline: 'Beschrijf samen wat je op de foto ziet.',
   tag: 'Beschrijven',
   description:
-    'Er verschijnt een foto op het scherm. Beschrijf wat je ziet — kleuren, mensen, voorwerpen, sfeer. De ander mag vragen stellen of aanvullen.',
+    'Bekijk de foto en vertel wat je ziet. Wie staat erop? Welke kleuren zie je? De ander kan vragen stellen of iets toevoegen.',
   howToPlay: [
     'Bekijk de foto en beschrijf wat je ziet: wat, waar, wie, hoe.',
     'De ander luistert, stelt vragen of vult aan.',

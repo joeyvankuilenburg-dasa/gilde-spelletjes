@@ -9,7 +9,7 @@ export const onderwerpenGame: Game = {
   tagline: 'Krijg een willekeurig gespreksonderwerp.',
   tag: 'Spreken',
   description:
-    'Druk op de knop en krijg een gespreksonderwerp passend bij het taalniveau. Vertel om de beurt over het onderwerp — de ander mag vragen stellen.',
+    'Druk op de knop voor een onderwerp dat past bij jullie taalniveau. Vertel om de beurt iets over dat onderwerp. De ander luistert en stelt vragen.',
   howToPlay: [
     'Kies een taalniveau (A1 t/m B2).',
     'Druk op "Volgend onderwerp" voor een willekeurige vraag.',
